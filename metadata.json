@@ -1,0 +1,7 @@
+{
+  "name": "Christmas Dig & Redeem",
+  "description": "A festive interactive experience where you can dig for hidden holiday treasures and redeem daily rewards. Toggle the entire Christmas update visibility with F1. Includes AI Voice Support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
